@@ -6,6 +6,7 @@
 
 ## v1.0
 
+- [v1.0.7 · Git 同步支持删除整个记忆空间](https://github.com/omdsh-dev/dsh-mnemon/releases/tag/v1.0.7) · 各设备升级并完成首次同步后，在记忆页删除原生记忆空间，其他设备下次同步时也会删除未改动的副本。如果副本的记忆、名称或描述有改动，或目录中留有本地备份，副本会保留。
 - [v1.0.6 · 修复委派写入与 ByteRover 状态误报](https://github.com/omdsh-dev/dsh-mnemon/releases/tag/v1.0.6) · 启用 OPS 按需工具目录后，PTC 会话中的子智能体也能找到已获授权的工具，将记忆写入指定的记忆空间。即使 ByteRover 命令正常退出，连接失败时也会显示异常。
 - [v1.0.5 · 修复技能复盘结果识别与 PTC 技能记录](https://github.com/omdsh-dev/dsh-mnemon/releases/tag/v1.0.5) · 技能复盘能识别只读子智能体在最终回复中返回的有效结果。PTC 模式下，通过 `tools.skill` 加载的技能也会计入使用记录，复盘时可以读取对应的 `SKILL.md`。
 - [v1.0.4 · 修复工作区路径解析与记忆同步](https://github.com/omdsh-dev/dsh-mnemon/releases/tag/v1.0.4) · 在 DSH 0.4.0-alpha.1 上，工作区路径由默认环境提供时，记忆页也能正常加载。跨设备同步遗忘操作后，新增记忆仍可继续合并。Pack 合并即使回滚，也会保留 CLI 已确认写入的记忆。

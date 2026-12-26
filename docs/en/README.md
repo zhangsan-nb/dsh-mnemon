@@ -41,6 +41,7 @@ dsh-mnemon gives DeepSeek Harness three kinds of memory: **runtime memory** in e
 
 ## What is new
 
+- After each machine syncs once on this version, deleting a native Memory Space from the Memory page also removes unchanged copies on the next sync. Copies with edits or local backups are kept. [v1.0.7](https://github.com/omdsh-dev/dsh-mnemon/releases/tag/v1.0.7)
 - In OPS PTC sessions, delegated writers can find the tools they need to save a memory to a specific Memory Space. ByteRover now reports connection failures even when its CLI exits successfully. [v1.0.6](https://github.com/omdsh-dev/dsh-mnemon/releases/tag/v1.0.6)
 - Skill reviews recognize valid results in a read-only subagent’s final reply. Reviews also see skills loaded through `tools.skill` in PTC mode and can use their `SKILL.md` files. [v1.0.5](https://github.com/omdsh-dev/dsh-mnemon/releases/tag/v1.0.5)
 - The Memory page works again on DSH 0.4.0-alpha.1 when the workspace path comes from its default environment. Git sync propagates forgotten memories without blocking new ones. Pack merges preserve confirmed CLI writes, even during rollback. [v1.0.4](https://github.com/omdsh-dev/dsh-mnemon/releases/tag/v1.0.4)
